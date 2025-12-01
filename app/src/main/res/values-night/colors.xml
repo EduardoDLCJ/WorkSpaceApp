@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <!-- Colores principales -->
+    <color name="colorPrimary" tools:ignore="MissingDefaultResource">#7986CB</color>
+    <color name="colorSecondary" tools:ignore="MissingDefaultResource">#64B5F6</color>
+    <color name="colorBackgroundLight" tools:ignore="MissingDefaultResource">#121212</color>
+    <color name="cardBackgroundLight" tools:ignore="MissingDefaultResource">#1E1E1E</color>
+    <color name="textPrimary" tools:ignore="MissingDefaultResource">#FFFFFF</color>
+    <color name="textSecondary" tools:ignore="MissingDefaultResource">#BBBBBB</color>
+    <color name="accentGreen" tools:ignore="MissingDefaultResource">#81C784</color>
+    <color name="accentGray" tools:ignore="MissingDefaultResource">#424242</color>
+
+    <!-- Fondo principal -->
+    <color name="gradientStart" tools:ignore="MissingDefaultResource">#1A237E</color>
+    <color name="gradientEnd" tools:ignore="MissingDefaultResource">#0D47A1</color>
+</resources>
